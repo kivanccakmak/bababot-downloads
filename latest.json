@@ -1,0 +1,43 @@
+{
+  "version": "0.1.0",
+  "publishedAt": "2026-04-27T20:30:00Z",
+  "changelogUrl": "https://gitlab.com/kivanccakmak/babot/-/releases/v0.1.0",
+  "downloads": {
+    "windows": {
+      "platform": "Windows",
+      "title": "Windows kurulum paketi (.exe)",
+      "description": "NSIS installer. Standart kullanıcı kurulumu için uygun.",
+      "size": "82 MB",
+      "url": "https://github.com/your-org/bababot-downloads/releases/download/v0.1.0/Bababot-Setup-0.1.0.exe",
+      "sha256": "PUT_SHA256_HERE",
+      "notes": [
+        "Windows 10/11 x64",
+        "Kurulumdan sonra BYOK AI opsiyoneldir"
+      ]
+    },
+    "mac": {
+      "platform": "macOS",
+      "title": "macOS disk imajı (.dmg)",
+      "description": "Apple Silicon ve Intel dağıtımı için DMG.",
+      "size": "89 MB",
+      "url": "https://github.com/your-org/bababot-downloads/releases/download/v0.1.0/Bababot-0.1.0.dmg",
+      "sha256": "PUT_SHA256_HERE",
+      "notes": [
+        "macOS 13+",
+        "İlk açılışta güvenlik izni isteyebilir"
+      ]
+    },
+    "linux": {
+      "platform": "Linux",
+      "title": "Linux AppImage",
+      "description": "Tek dosyalı taşınabilir dağıtım.",
+      "size": "94 MB",
+      "url": "https://github.com/your-org/bababot-downloads/releases/download/v0.1.0/Bababot-0.1.0.AppImage",
+      "sha256": "PUT_SHA256_HERE",
+      "notes": [
+        "x64 AppImage",
+        "Çalıştırmadan önce +x izni ver"
+      ]
+    }
+  }
+}
